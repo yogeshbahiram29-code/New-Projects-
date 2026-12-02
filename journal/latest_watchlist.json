@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-13",
-   "regime_on": false,
-   "picks": [
-    {
-     "symbol": "TECHM",
-     "setup": "pullback",
-     "score": 83.9,
-     "trigger": 1793.29,
-     "stop": 1746.41,
-     "t1": 1887.05,
-     "t2": 1933.95
-    },
-    {
-     "symbol": "COFORGE",
-     "setup": "pullback",
-     "score": 78.8,
-     "trigger": 2075.87,
-     "stop": 1966.42,
-     "t1": 2294.77,
-     "t2": 2404.23
-    },
-    {
-     "symbol": "LGEINDIA",
-     "setup": "pullback",
-     "score": 74.2,
-     "trigger": 1781.78,
-     "stop": 1702.66,
-     "t1": 1940.02,
-     "t2": 2019.15
-    },
-    {
-     "symbol": "CEMPRO",
-     "setup": "pullback",
-     "score": 74.0,
-     "trigger": 1331.33,
-     "stop": 1224.99,
-     "t1": 1544.01,
-     "t2": 1650.35
-    },
-    {
-     "symbol": "KALYANKJIL",
-     "setup": "no setup yet",
-     "score": 69.0,
-     "trigger": 718.77,
-     "stop": 661.99,
-     "t1": 832.33,
-     "t2": 889.11
-    }
-   ]
-  },
-  {
    "date": "2026-11-16",
    "regime_on": false,
    "picks": [
@@ -507,6 +456,57 @@
      "stop": 319.54,
      "t1": 351.31,
      "t2": 361.9
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "regime_on": false,
+   "picks": [
+    {
+     "symbol": "BOSCHLTD",
+     "setup": "breakout",
+     "score": 88.9,
+     "trigger": 54038.98,
+     "stop": 52174.31,
+     "t1": 57768.32,
+     "t2": 59633.0
+    },
+    {
+     "symbol": "PVRINOX",
+     "setup": "pullback",
+     "score": 86.3,
+     "trigger": 1685.68,
+     "stop": 1610.72,
+     "t1": 1835.6,
+     "t2": 1910.57
+    },
+    {
+     "symbol": "SHYAMMETL",
+     "setup": "breakout",
+     "score": 83.1,
+     "trigger": 1428.43,
+     "stop": 1298.83,
+     "t1": 1687.63,
+     "t2": 1817.23
+    },
+    {
+     "symbol": "BHARTIARTL",
+     "setup": "pullback",
+     "score": 82.7,
+     "trigger": 2134.63,
+     "stop": 2044.64,
+     "t1": 2314.61,
+     "t2": 2404.61
+    },
+    {
+     "symbol": "HAL",
+     "setup": "breakout",
+     "score": 82.3,
+     "trigger": 5435.93,
+     "stop": 5210.8,
+     "t1": 5886.19,
+     "t2": 6111.33
     }
    ]
   }
