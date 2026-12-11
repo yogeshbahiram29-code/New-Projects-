@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-20",
-   "regime_on": false,
-   "picks": [
-    {
-     "symbol": "ENGINERSIN",
-     "setup": "pullback",
-     "score": 87.2,
-     "trigger": 305.3,
-     "stop": 291.65,
-     "t1": 332.6,
-     "t2": 346.26
-    },
-    {
-     "symbol": "SONACOMS",
-     "setup": "pullback",
-     "score": 86.5,
-     "trigger": 903.7,
-     "stop": 876.29,
-     "t1": 958.52,
-     "t2": 985.93
-    },
-    {
-     "symbol": "NYKAA",
-     "setup": "pullback",
-     "score": 86.5,
-     "trigger": 365.87,
-     "stop": 349.26,
-     "t1": 399.09,
-     "t2": 415.7
-    },
-    {
-     "symbol": "ETERNAL",
-     "setup": "pullback",
-     "score": 86.1,
-     "trigger": 365.97,
-     "stop": 354.09,
-     "t1": 389.73,
-     "t2": 401.61
-    },
-    {
-     "symbol": "ADANIPORTS",
-     "setup": "pullback",
-     "score": 84.5,
-     "trigger": 1932.13,
-     "stop": 1864.41,
-     "t1": 2067.57,
-     "t2": 2135.3
-    }
-   ]
-  },
-  {
    "date": "2026-11-23",
    "regime_on": false,
    "picks": [
@@ -507,6 +456,57 @@
      "stop": 485.77,
      "t1": 556.24,
      "t2": 579.73
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "regime_on": true,
+   "picks": [
+    {
+     "symbol": "KOTAKBANK",
+     "setup": "pullback",
+     "score": 90.9,
+     "trigger": 519.02,
+     "stop": 506.41,
+     "t1": 544.24,
+     "t2": 556.85
+    },
+    {
+     "symbol": "IGIL",
+     "setup": "pullback",
+     "score": 84.2,
+     "trigger": 491.39,
+     "stop": 451.49,
+     "t1": 571.19,
+     "t2": 611.09
+    },
+    {
+     "symbol": "RADICO",
+     "setup": "pullback",
+     "score": 75.6,
+     "trigger": 4739.73,
+     "stop": 4501.33,
+     "t1": 5216.53,
+     "t2": 5454.96
+    },
+    {
+     "symbol": "TRENT",
+     "setup": "pullback",
+     "score": 74.5,
+     "trigger": 3296.99,
+     "stop": 3190.41,
+     "t1": 3510.15,
+     "t2": 3616.73
+    },
+    {
+     "symbol": "CUPID",
+     "setup": "no setup yet",
+     "score": 69.0,
+     "trigger": 475.47,
+     "stop": 439.28,
+     "t1": 547.85,
+     "t2": 584.04
     }
    ]
   }
