@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-23",
-   "regime_on": false,
-   "picks": [
-    {
-     "symbol": "ENGINERSIN",
-     "setup": "pullback",
-     "score": 87.6,
-     "trigger": 304.45,
-     "stop": 291.73,
-     "t1": 329.89,
-     "t2": 342.63
-    },
-    {
-     "symbol": "PPLPHARMA",
-     "setup": "pullback",
-     "score": 86.7,
-     "trigger": 241.74,
-     "stop": 232.21,
-     "t1": 260.8,
-     "t2": 270.33
-    },
-    {
-     "symbol": "ETERNAL",
-     "setup": "pullback",
-     "score": 86.6,
-     "trigger": 369.27,
-     "stop": 354.11,
-     "t1": 399.59,
-     "t2": 414.75
-    },
-    {
-     "symbol": "SONACOMS",
-     "setup": "pullback",
-     "score": 86.6,
-     "trigger": 900.7,
-     "stop": 873.69,
-     "t1": 954.72,
-     "t2": 981.74
-    },
-    {
-     "symbol": "SANSERA",
-     "setup": "pullback",
-     "score": 85.0,
-     "trigger": 4853.85,
-     "stop": 4371.83,
-     "t1": 5817.89,
-     "t2": 6299.91
-    }
-   ]
-  },
-  {
    "date": "2026-11-25",
    "regime_on": false,
    "picks": [
@@ -509,6 +458,11 @@
      "t2": 584.04
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "regime_on": true,
+   "picks": []
   }
  ]
 }
