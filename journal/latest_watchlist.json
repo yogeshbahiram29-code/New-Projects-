@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-25",
-   "regime_on": false,
-   "picks": [
-    {
-     "symbol": "SANSERA",
-     "setup": "pullback",
-     "score": 89.0,
-     "trigger": 4734.73,
-     "stop": 4372.5,
-     "t1": 5459.19,
-     "t2": 5821.42
-    },
-    {
-     "symbol": "SHYAMMETL",
-     "setup": "pullback",
-     "score": 88.1,
-     "trigger": 1310.71,
-     "stop": 1248.5,
-     "t1": 1435.13,
-     "t2": 1497.35
-    },
-    {
-     "symbol": "ACUTAAS",
-     "setup": "pullback",
-     "score": 85.0,
-     "trigger": 3996.99,
-     "stop": 3679.74,
-     "t1": 4631.49,
-     "t2": 4948.74
-    },
-    {
-     "symbol": "ENGINERSIN",
-     "setup": "pullback",
-     "score": 84.5,
-     "trigger": 301.05,
-     "stop": 283.81,
-     "t1": 335.53,
-     "t2": 352.77
-    },
-    {
-     "symbol": "SONACOMS",
-     "setup": "pullback",
-     "score": 83.5,
-     "trigger": 893.94,
-     "stop": 870.12,
-     "t1": 941.58,
-     "t2": 965.41
-    }
-   ]
-  },
-  {
    "date": "2026-11-26",
    "regime_on": false,
    "picks": [
@@ -463,6 +412,57 @@
    "date": "2026-12-11",
    "regime_on": true,
    "picks": []
+  },
+  {
+   "date": "2026-12-14",
+   "regime_on": true,
+   "picks": [
+    {
+     "symbol": "INDHOTEL",
+     "setup": "pullback",
+     "score": 92.0,
+     "trigger": 929.18,
+     "stop": 884.69,
+     "t1": 1018.16,
+     "t2": 1062.65
+    },
+    {
+     "symbol": "MINDACORP",
+     "setup": "breakout",
+     "score": 89.4,
+     "trigger": 798.8,
+     "stop": 722.3,
+     "t1": 951.8,
+     "t2": 1028.3
+    },
+    {
+     "symbol": "LTTS",
+     "setup": "pullback",
+     "score": 87.8,
+     "trigger": 4484.48,
+     "stop": 4339.28,
+     "t1": 4774.88,
+     "t2": 4920.08
+    },
+    {
+     "symbol": "IGIL",
+     "setup": "pullback",
+     "score": 86.1,
+     "trigger": 477.73,
+     "stop": 451.54,
+     "t1": 530.11,
+     "t2": 556.3
+    },
+    {
+     "symbol": "PRESTIGE",
+     "setup": "pullback",
+     "score": 86.1,
+     "trigger": 1827.13,
+     "stop": 1690.13,
+     "t1": 2101.13,
+     "t2": 2238.13
+    }
+   ]
   }
  ]
 }
