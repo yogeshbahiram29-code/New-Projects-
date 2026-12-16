@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-26",
-   "regime_on": false,
-   "picks": [
-    {
-     "symbol": "IGIL",
-     "setup": "pullback",
-     "score": 86.8,
-     "trigger": 437.04,
-     "stop": 408.78,
-     "t1": 493.56,
-     "t2": 521.82
-    },
-    {
-     "symbol": "PPLPHARMA",
-     "setup": "pullback",
-     "score": 85.7,
-     "trigger": 240.52,
-     "stop": 218.2,
-     "t1": 285.16,
-     "t2": 307.48
-    },
-    {
-     "symbol": "ETERNAL",
-     "setup": "pullback",
-     "score": 85.3,
-     "trigger": 375.98,
-     "stop": 353.96,
-     "t1": 420.02,
-     "t2": 442.04
-    },
-    {
-     "symbol": "SANSERA",
-     "setup": "pullback",
-     "score": 85.0,
-     "trigger": 4722.72,
-     "stop": 4374.74,
-     "t1": 5418.68,
-     "t2": 5766.66
-    },
-    {
-     "symbol": "SHYAMMETL",
-     "setup": "pullback",
-     "score": 84.0,
-     "trigger": 1305.2,
-     "stop": 1248.97,
-     "t1": 1417.66,
-     "t2": 1473.91
-    }
-   ]
-  },
-  {
    "date": "2026-11-27",
    "regime_on": false,
    "picks": [
@@ -461,6 +410,57 @@
      "stop": 1690.13,
      "t1": 2101.13,
      "t2": 2238.13
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "regime_on": true,
+   "picks": [
+    {
+     "symbol": "KALYANKJIL",
+     "setup": "pullback",
+     "score": 92.3,
+     "trigger": 709.41,
+     "stop": 653.22,
+     "t1": 821.79,
+     "t2": 877.98
+    },
+    {
+     "symbol": "INDHOTEL",
+     "setup": "pullback",
+     "score": 91.6,
+     "trigger": 921.52,
+     "stop": 884.81,
+     "t1": 994.94,
+     "t2": 1031.66
+    },
+    {
+     "symbol": "KOTAKBANK",
+     "setup": "pullback",
+     "score": 91.0,
+     "trigger": 525.52,
+     "stop": 501.59,
+     "t1": 573.38,
+     "t2": 597.34
+    },
+    {
+     "symbol": "MCX",
+     "setup": "pullback",
+     "score": 87.6,
+     "trigger": 4164.16,
+     "stop": 3925.21,
+     "t1": 4642.06,
+     "t2": 4881.01
+    },
+    {
+     "symbol": "IGIL",
+     "setup": "pullback",
+     "score": 87.4,
+     "trigger": 473.62,
+     "stop": 451.74,
+     "t1": 517.38,
+     "t2": 539.28
     }
    ]
   }
