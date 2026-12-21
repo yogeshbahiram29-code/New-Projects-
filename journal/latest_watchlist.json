@@ -429,7 +429,7 @@
     {
      "symbol": "PNB",
      "setup": "pullback",
-     "score": 94.5,
+     "score": 94.6,
      "trigger": 149.1,
      "stop": 140.54,
      "t1": 166.22,
@@ -456,7 +456,7 @@
     {
      "symbol": "ACUTAAS",
      "setup": "pullback",
-     "score": 91.7,
+     "score": 91.8,
      "trigger": 4332.83,
      "stop": 4135.58,
      "t1": 4727.33,
