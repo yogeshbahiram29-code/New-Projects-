@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-12-03",
-   "regime_on": false,
-   "picks": [
-    {
-     "symbol": "UNOMINDA",
-     "setup": "breakout",
-     "score": 90.1,
-     "trigger": 1447.75,
-     "stop": 1342.67,
-     "t1": 1657.91,
-     "t2": 1762.99
-    },
-    {
-     "symbol": "PVRINOX",
-     "setup": "pullback",
-     "score": 89.2,
-     "trigger": 1708.01,
-     "stop": 1611.04,
-     "t1": 1901.95,
-     "t2": 1998.92
-    },
-    {
-     "symbol": "UNIONBANK",
-     "setup": "pullback",
-     "score": 85.0,
-     "trigger": 213.59,
-     "stop": 205.31,
-     "t1": 230.15,
-     "t2": 238.46
-    },
-    {
-     "symbol": "GAIL",
-     "setup": "pullback",
-     "score": 82.7,
-     "trigger": 191.09,
-     "stop": 183.27,
-     "t1": 206.73,
-     "t2": 214.55
-    },
-    {
-     "symbol": "AUROPHARMA",
-     "setup": "breakout",
-     "score": 81.2,
-     "trigger": 1881.88,
-     "stop": 1767.01,
-     "t1": 2111.62,
-     "t2": 2226.49
-    }
-   ]
-  },
-  {
    "date": "2026-12-04",
    "regime_on": false,
    "picks": [
@@ -461,6 +410,57 @@
      "stop": 4135.58,
      "t1": 4727.33,
      "t2": 4924.58
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "regime_on": true,
+   "picks": [
+    {
+     "symbol": "JYOTICNC",
+     "setup": "pullback",
+     "score": 94.8,
+     "trigger": 1176.17,
+     "stop": 1108.02,
+     "t1": 1312.47,
+     "t2": 1380.65
+    },
+    {
+     "symbol": "SONACOMS",
+     "setup": "pullback",
+     "score": 92.0,
+     "trigger": 987.94,
+     "stop": 954.89,
+     "t1": 1054.04,
+     "t2": 1087.09
+    },
+    {
+     "symbol": "ITCHOTELS",
+     "setup": "pullback",
+     "score": 90.2,
+     "trigger": 200.41,
+     "stop": 192.02,
+     "t1": 217.19,
+     "t2": 225.58
+    },
+    {
+     "symbol": "FLUOROCHEM",
+     "setup": "pullback",
+     "score": 88.7,
+     "trigger": 5560.55,
+     "stop": 5325.02,
+     "t1": 6031.61,
+     "t2": 6267.15
+    },
+    {
+     "symbol": "ASAHIINDIA",
+     "setup": "pullback",
+     "score": 88.6,
+     "trigger": 1190.19,
+     "stop": 1141.24,
+     "t1": 1288.09,
+     "t2": 1337.04
     }
    ]
   }
