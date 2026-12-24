@@ -1,57 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-12-07",
-   "regime_on": true,
-   "picks": [
-    {
-     "symbol": "BOSCHLTD",
-     "setup": "breakout",
-     "score": 89.8,
-     "trigger": 56796.74,
-     "stop": 53507.41,
-     "t1": 63375.4,
-     "t2": 66664.74
-    },
-    {
-     "symbol": "POONAWALLA",
-     "setup": "pullback",
-     "score": 89.0,
-     "trigger": 509.41,
-     "stop": 485.61,
-     "t1": 557.01,
-     "t2": 580.81
-    },
-    {
-     "symbol": "DLF",
-     "setup": "pullback",
-     "score": 88.4,
-     "trigger": 797.65,
-     "stop": 765.68,
-     "t1": 861.59,
-     "t2": 893.56
-    },
-    {
-     "symbol": "JYOTICNC",
-     "setup": "breakout",
-     "score": 87.5,
-     "trigger": 1197.2,
-     "stop": 1106.55,
-     "t1": 1378.5,
-     "t2": 1469.15
-    },
-    {
-     "symbol": "FLUOROCHEM",
-     "setup": "breakout",
-     "score": 86.3,
-     "trigger": 5505.4,
-     "stop": 5155.65,
-     "t1": 6204.9,
-     "t2": 6554.65
-    }
-   ]
-  },
-  {
    "date": "2026-12-08",
    "regime_on": true,
    "picks": [
@@ -461,6 +410,57 @@
      "stop": 1600.76,
      "t1": 1725.8,
      "t2": 1767.48
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "regime_on": true,
+   "picks": [
+    {
+     "symbol": "PETRONET",
+     "setup": "pullback",
+     "score": 92.8,
+     "trigger": 341.69,
+     "stop": 323.97,
+     "t1": 377.13,
+     "t2": 394.85
+    },
+    {
+     "symbol": "SONACOMS",
+     "setup": "pullback",
+     "score": 92.0,
+     "trigger": 983.78,
+     "stop": 955.25,
+     "t1": 1040.84,
+     "t2": 1069.37
+    },
+    {
+     "symbol": "GROWW",
+     "setup": "pullback",
+     "score": 91.3,
+     "trigger": 243.76,
+     "stop": 232.67,
+     "t1": 265.94,
+     "t2": 277.05
+    },
+    {
+     "symbol": "MOTILALOFS",
+     "setup": "pullback",
+     "score": 89.6,
+     "trigger": 1313.31,
+     "stop": 1226.7,
+     "t1": 1486.53,
+     "t2": 1573.14
+    },
+    {
+     "symbol": "MARICO",
+     "setup": "pullback",
+     "score": 89.2,
+     "trigger": 959.81,
+     "stop": 931.61,
+     "t1": 1016.21,
+     "t2": 1044.42
     }
    ]
   }
